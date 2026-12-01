@@ -42,6 +42,9 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 ### 🔭 Selected Works & Projects
 
 <!--START_SECTION:projects-->
+- 🚀 **[Edge-AI-2](https://github.com/ANIL6190/Edge-AI-2)** &nbsp;`Python`
+  > Interactive simulation and software engineering project.
+
 - 🚀 **[Edge-AI](https://github.com/ANIL6190/Edge-AI)** &nbsp;`Python`
   > Interactive simulation and software engineering project.
 

@@ -109,7 +109,7 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🌱 Created branch `main` in [`Edge-AI-2`](https://github.com/ANIL6190/Edge-AI-2) • `21h ago`
+- 🌱 Created branch `main` in [`Edge-AI-2`](https://github.com/ANIL6190/Edge-AI-2) • `1d ago`
 - 🔨 Pushed **1 commit** to [`Edge-AI`](https://github.com/ANIL6190/Edge-AI) • `Nov 23, 2026`
 - 🌱 Created branch `main` in [`Edge-AI`](https://github.com/ANIL6190/Edge-AI) • `Nov 23, 2026`
 <!--END_SECTION:activity-->

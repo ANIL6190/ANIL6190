@@ -109,5 +109,5 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🌱 Created branch `main` in [`Edge-AI-2`](https://github.com/ANIL6190/Edge-AI-2) • `Dec 01, 2026`
+_No recent public activity._
 <!--END_SECTION:activity-->

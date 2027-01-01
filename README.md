@@ -42,6 +42,9 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 ### 🔭 Selected Works & Projects
 
 <!--START_SECTION:projects-->
+- 🏎️ **[CARLA-Deep-RL](https://github.com/ANIL6190/CARLA-Deep-RL)** &nbsp;`C#`
+  > An autonomous driving simulator built in Unity 6 where a self-driving car learns to follow lanes, handle sharp curves, avoid obstacles, and safely reverse out of deadlocks—with built-in safety braking and human guidance.
+
 - 🚀 **[Edge-AI-2](https://github.com/ANIL6190/Edge-AI-2)** &nbsp;`Python`
   > Interactive simulation and software engineering project.
 
@@ -49,9 +52,6 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
   > Interactive simulation and software engineering project.
 
 - 🚀 **[Kalki-Neon-Dharma](https://github.com/ANIL6190/Kalki-Neon-Dharma)** &nbsp;`C#`
-  > Interactive simulation and software engineering project.
-
-- 🏎️ **[CARLA-Deep-RL](https://github.com/ANIL6190/CARLA-Deep-RL)** &nbsp;
   > Interactive simulation and software engineering project.
 
 - 🚀 **[ZeroTrace](https://github.com/ANIL6190/ZeroTrace)** &nbsp;`Kotlin`

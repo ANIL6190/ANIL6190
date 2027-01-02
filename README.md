@@ -42,6 +42,9 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 ### 🔭 Selected Works & Projects
 
 <!--START_SECTION:projects-->
+- 🧊 **[Ksheera-Raksha](https://github.com/ANIL6190/Ksheera-Raksha)** &nbsp;`ShaderLab` `MATLAB` `Digital Twin` `Thermal Physics`
+  > Low-cost 5-layer PCM & polyurethane insulated milk chilling digital twin. Combines MATLAB transient thermal ODE physics simulation with a real-time Unity URP 3D heat-map visualization for small-scale dairy farmers.
+
 - 🏎️ **[CARLA-Deep-RL](https://github.com/ANIL6190/CARLA-Deep-RL)** &nbsp;`C#`
   > An autonomous driving simulator built in Unity 6 where a self-driving car learns to follow lanes, handle sharp curves, avoid obstacles, and safely reverse out of deadlocks—with built-in safety braking and human guidance.
 
@@ -57,14 +60,8 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 - 🚀 **[ZeroTrace](https://github.com/ANIL6190/ZeroTrace)** &nbsp;`Kotlin`
   > Interactive simulation and software engineering project.
 
-- 🚀 **[AI-Powered-Cybersecurity-Awareness-Assistant](https://github.com/ANIL6190/AI-Powered-Cybersecurity-Awareness-Assistant)** &nbsp;`Python`
-  > Interactive simulation and software engineering project.
-
 - 🔍 **[Lost-and-Found-System](https://github.com/ANIL6190/Lost-and-Found-System)** &nbsp;`Next.js` `TypeScript` `Graph / Trie Algorithms` &nbsp;🍴 1
   > Smart Lost & Found platform utilizing BFS graphs for proximity matching, Trie prefix tree autocomplete, MaxHeap priority queues, and LinkedList log feeds. Built with Next.js, TypeScript
-
-- 🧊 **[Ksheera-Raksha](https://github.com/ANIL6190/Ksheera-Raksha)** &nbsp;`ShaderLab` `MATLAB` `Digital Twin` `Thermal Physics`
-  > Low-cost 5-layer PCM & polyurethane insulated milk chilling digital twin. Combines MATLAB transient thermal ODE physics simulation with a real-time Unity URP 3D heat-map visualization for small-scale dairy farmers.
 
 - 🪐 **[3-Body-Problem-Simulation](https://github.com/ANIL6190/3-Body-Problem-Simulation)** &nbsp;`Unity URP` `C#` `Astrophysics` `Physics Engine`
   > 3D N-body gravitational simulation in Unity URP featuring General Relativity spacetime fabric distortion, Plummer potential gravity wells, Velocity Verlet physics, real astronomical scaling, and interactive multi-target orbit cameras.
@@ -109,5 +106,5 @@ I am an **AI & ML Engineering student** focused on **computational astrophysics*
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🔨 Pushed **1 commit** to [`CARLA-Deep-RL`](https://github.com/ANIL6190/CARLA-Deep-RL) • `8h ago`
+- 🔨 Pushed **1 commit** to [`CARLA-Deep-RL`](https://github.com/ANIL6190/CARLA-Deep-RL) • `16h ago`
 <!--END_SECTION:activity-->
